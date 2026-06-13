@@ -4,66 +4,59 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Private Feedback | Auto Care, Blenheim</title>
-<meta name="description" content="Send Auto Care private feedback. Tell us what we could do better — it goes straight to the workshop." />
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%231a1c1f'/><text x='50' y='70' font-size='58' font-family='Arial Black,Arial' font-weight='900' text-anchor='middle' fill='%23ff6a13'>A</text></svg>" />
+<meta name="description" content="Tell Auto Care in Blenheim how we did — your feedback goes straight to the workshop, privately." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%23161616'/%3E%3Ctext x='50' y='68' font-family='Arial Black,sans-serif' font-size='52' font-weight='900' fill='%23ff7a18' text-anchor='middle'%3EAC%3C/text%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Fjalla+One&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@500;600;700;800&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 <style>
-:root{--ink:#1a1c1f;--bone:#f4f1ec;--line:#e3ded6;--muted:#6c6f74;--accent:#ff6a13;--accent-d:#e15500;--radius:4px}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Karla',system-ui,Arial,sans-serif;background:var(--bone);color:var(--ink);line-height:1.6;min-height:100vh;display:flex;flex-direction:column}
-a{color:inherit;text-decoration:none}
-h1{font-family:'Fjalla One',sans-serif;text-transform:uppercase;letter-spacing:.5px;line-height:1.06}
-.nav{background:var(--ink);position:sticky;top:0;z-index:20}
-.nav .wrap{max-width:1180px;margin:0 auto;padding:0 22px;height:66px;display:flex;align-items:center;justify-content:space-between}
-.logo{display:flex;align-items:center;gap:11px;color:#fff}
-.logo .mark{width:36px;height:36px;border-radius:var(--radius);background:var(--accent);display:grid;place-items:center;font-family:'Fjalla One';font-size:1.3rem}
-.logo b{font-family:'Fjalla One';font-weight:400;font-size:1.3rem;letter-spacing:1px;text-transform:uppercase}
-.nav a.back{color:#cdd0d4;font-weight:600;font-size:.95rem}
-.nav a.back:hover{color:#fff}
-.wrapper{flex:1;max-width:640px;margin:0 auto;padding:64px 22px;width:100%}
-.eyebrow{font-family:'Fjalla One';text-transform:uppercase;letter-spacing:3px;font-size:.78rem;color:var(--accent)}
-h1{font-size:clamp(2rem,5vw,2.8rem);margin:12px 0 14px}
-.sub{color:var(--muted);font-size:1.08rem;margin-bottom:30px}
-.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:34px}
-form .field{margin-bottom:16px}
-form label{display:block;font-weight:600;font-size:.88rem;margin-bottom:6px}
-form input,form textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:var(--radius);font-family:inherit;font-size:1rem;background:#fff}
-form input:focus,form textarea:focus{outline:none;border-color:var(--accent)}
-form textarea{min-height:130px;resize:vertical}
-.btn{display:inline-flex;align-items:center;gap:.5rem;font-family:'Fjalla One';text-transform:uppercase;letter-spacing:1.2px;font-size:1rem;padding:15px 30px;border-radius:var(--radius);background:var(--accent);color:#fff;border:none;cursor:pointer;transition:.18s;width:100%;justify-content:center}
-.btn:hover{background:var(--accent-d)}
-.note{font-size:.85rem;color:var(--muted);margin-top:18px}
-footer{background:#121316;color:#9a9da2;text-align:center;padding:26px;font-size:.85rem}
-footer a{color:#cfd2d6}
+  :root{--ink:#141414;--accent:#ff7a18;--accent-deep:#e85d04;--bone:#f4f1ec}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Outfit',sans-serif;background:var(--bone);color:#222;line-height:1.6;min-height:100vh;display:flex;flex-direction:column}
+  h1,h3{font-family:'Saira Condensed',sans-serif;text-transform:uppercase;line-height:1}
+  a{color:inherit;text-decoration:none}
+  .top{background:var(--ink);padding:18px 24px}
+  .top .wrap{max-width:1000px;margin:0 auto;display:flex;align-items:center;gap:11px}
+  .mark{width:36px;height:36px;border-radius:7px;background:var(--accent);display:grid;place-items:center;font-family:'Saira Condensed';font-weight:800;color:#161616;font-size:19px}
+  .top b{color:#fff;font-family:'Saira Condensed';font-weight:800;font-size:22px;text-transform:uppercase}
+  .top small{color:#9a9a9a;font-size:11px;letter-spacing:.2em;text-transform:uppercase;display:block;margin-top:-3px}
+  main{flex:1;max-width:600px;margin:0 auto;padding:56px 24px;width:100%}
+  .card{background:#fff;border:1px solid #e7e2da;border-radius:8px;padding:38px 34px;box-shadow:0 18px 50px -30px rgba(0,0,0,.4)}
+  .eyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:12.5px;font-weight:600;color:var(--accent)}
+  h1{font-size:38px;font-weight:800;margin:10px 0 8px;color:#161616}
+  p.intro{color:#555;font-size:16px;margin-bottom:26px}
+  .field{margin-bottom:16px}
+  .field label{display:block;font-size:12.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#444;margin-bottom:6px}
+  .field input,.field textarea{width:100%;border:1.5px solid #dcd7cf;border-radius:5px;padding:12px 14px;font-family:'Outfit';font-size:15px;background:#fafafa}
+  .field input:focus,.field textarea:focus{outline:none;border-color:var(--accent);background:#fff;box-shadow:0 0 0 3px rgba(255,122,24,.13)}
+  .field textarea{resize:vertical;min-height:120px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-family:'Saira Condensed';text-transform:uppercase;letter-spacing:.06em;font-weight:700;font-size:18px;padding:15px 28px;border-radius:6px;cursor:pointer;border:0;background:var(--accent);color:#161616;width:100%;transition:.18s}
+  .btn:hover{background:var(--accent-deep);color:#fff}
+  .back{display:inline-block;margin-top:24px;color:#161616;font-weight:600;font-size:14.5px}
+  .back:hover{color:var(--accent)}
+  footer{text-align:center;padding:26px;color:#999;font-size:13px}
 </style>
 </head>
 <body>
-<div class="nav"><div class="wrap">
-  <a class="logo" href="index.html"><span class="mark">A</span><b>Auto Care</b></a>
-  <a class="back" href="index.html">&larr; Back to site</a>
-</div></div>
-
-<div class="wrapper">
-  <span class="eyebrow">Just between us</span>
-  <h1>Tell us what we could do better</h1>
-  <p class="sub">If something wasn't right, we want to hear it before anyone else does. This message goes straight to the Auto Care workshop &mdash; it isn't posted publicly.</p>
+<div class="top"><div class="wrap"><span class="mark">AC</span><span><b>Auto Care</b><small>Blenheim Mechanic</small></span></div></div>
+<main>
   <div class="card">
-    <form action="https://formsubmit.co/info@autocare.co.nz" method="POST">
-      <input type="hidden" name="_subject" value="Private feedback from Auto Care" />
-      <input type="hidden" name="_captcha" value="false" />
+    <p class="eyebrow">Straight to the workshop</p>
+    <h1>Tell us how we did</h1>
+    <p class="intro">If something wasn't right, we want to hear it first so we can put it right. This goes privately to Tristian — not posted anywhere public.</p>
+    <form action="https://formsubmit.co/tristian@autocare.example" method="POST">
+      <input type="hidden" name="_subject" value="Private feedback from Auto Care website" />
       <input type="text" name="_honey" style="display:none" />
-      <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" /></div>
-      <div class="field"><label for="contact">Phone or email</label><input id="contact" name="contact" type="text" /></div>
-      <div class="field"><label for="msg">What happened?</label><textarea id="msg" name="message" required></textarea></div>
-      <button class="btn" type="submit">Send privately</button>
+      <input type="hidden" name="_template" value="table" />
+      <div class="field"><label>Name</label><input type="text" name="Name" required /></div>
+      <div class="field"><label>Phone or email</label><input type="text" name="Contact" /></div>
+      <div class="field"><label>How was your experience?</label><textarea name="Feedback" placeholder="Tell us what happened and how we can do better." required></textarea></div>
+      <button class="btn" type="submit">Send Feedback</button>
     </form>
-    <p class="note">Or call us directly on <a href="tel:+6435783820" style="color:var(--accent);font-weight:700">03 578 3820</a> &mdash; we'd rather fix it than read about it.</p>
+    <a class="back" href="index.html">← Back to Auto Care</a>
   </div>
-</div>
-
-<footer>&copy; <span id="yr"></span> Auto Care &mdash; Blenheim &middot; <a href="index.html">Home</a> &middot; <a href="privacy.html">Privacy</a></footer>
+</main>
+<footer>© <span id="yr"></span> Auto Care, Blenheim · <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></footer>
 <script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
 </body>
 </html>
